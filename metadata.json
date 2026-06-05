@@ -1,0 +1,6 @@
+{
+  "name": "Bus Builder",
+  "description": "A minimalist application for building a bus with drag-and-drop. Designed for children.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
